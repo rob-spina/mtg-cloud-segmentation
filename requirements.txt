@@ -1,0 +1,11 @@
+eumdac>=4.0.0
+satpy
+xarray
+zarr
+netCDF4
+numpy
+scipy
+pandas
+matplotlib
+torch
+mlflow

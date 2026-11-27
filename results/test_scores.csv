@@ -1,0 +1,11 @@
+insieme,metodo,iou,recall,precision,accuracy
+tutte,unet,0.846,0.923,0.91,0.933
+tutte,soglia,0.559,0.756,0.683,0.764
+giorno (12 UTC),unet,0.879,0.94,0.931,0.943
+giorno (12 UTC),soglia,0.642,0.699,0.888,0.828
+notte (00 UTC),unet,0.805,0.901,0.883,0.924
+notte (00 UTC),soglia,0.492,0.828,0.548,0.7
+bordi delle nubi,unet,0.623,0.77,0.766,0.771
+bordi delle nubi,soglia,0.34,0.448,0.584,0.572
+interno,unet,0.958,0.987,0.969,0.984
+interno,soglia,0.648,0.885,0.708,0.824

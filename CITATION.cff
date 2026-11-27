@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "mtg-cloud-segmentation: emulating the EUMETSAT MTG FCI cloud mask with a U-Net"
+version: 1.0.0
+date-released: 2026-11-27
+authors:
+  - family-names: Spina
+    given-names: Roberto
+    affiliation: "INAF - Catania Astrophysical Observatory"
+    orcid: "https://orcid.org/0000-0001-7393-7249"
+license: MIT
+repository-code: "https://github.com/rob-spina/mtg-cloud-segmentation"
+abstract: >-
+  End-to-end machine-learning prototype that learns the EUMETSAT MTG-I1 FCI
+  Level 2 cloud mask from seven FCI Level 1c channels over the Mediterranean.
+  It covers partial download of FCI chunks with eumdac, reading with satpy,
+  orientation checks, storage in Zarr, a small PyTorch U-Net tracked with
+  MLflow, a day-based train/validation/test split and a comparison with a
+  brightness-temperature threshold baseline. On six unseen test scenes the
+  U-Net reaches an IoU of 0.85 for the cloudy class, against 0.56 for the
+  threshold baseline.
+keywords:
+  - cloud mask
+  - semantic segmentation
+  - U-Net
+  - EUMETSAT
+  - MTG
+  - FCI
+  - satellite imagery
+  - machine learning
+  - Zarr
+  - MLflow
+  - Python
