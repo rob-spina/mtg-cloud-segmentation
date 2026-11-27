@@ -1,5 +1,7 @@
 # Emulating the EUMETSAT MTG FCI cloud mask with a U-Net
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24598531.svg)](https://doi.org/10.5281/zenodo.24598531)
+
 This project trains a small convolutional network (U-Net) to reproduce the operational
 **cloud mask** of EUMETSAT's new geostationary imager, **MTG-I1 FCI**, from seven of its
 Level 1c channels, over the Mediterranean. It is an end-to-end prototype: data access,
