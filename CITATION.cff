@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "mtg-cloud-segmentation: emulating the EUMETSAT MTG FCI cloud mask with a U-Net"
-version: 1.0.0
-date-released: 2026-11-27
+version: 1.0.1
+date-released: 2026-12-15
 authors:
   - family-names: Spina
     given-names: Roberto
