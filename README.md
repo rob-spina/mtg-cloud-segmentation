@@ -1,5 +1,8 @@
 # Emulating the EUMETSAT MTG FCI cloud mask with a U-Net
 
+**Research prototype, not for operational or commercial use.**
+EUMETSAT data are not included and are not redistributed; users must obtain their own EUMETSAT licence.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24598531.svg)](https://doi.org/10.5281/zenodo.24598531)
 
 This project trains a small convolutional network (U-Net) to reproduce the operational
