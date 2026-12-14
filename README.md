@@ -1,7 +1,7 @@
 # Emulating the EUMETSAT MTG FCI cloud mask with a U-Net
 
-**Research prototype, not for operational or commercial use.**
-EUMETSAT data are not included and are not redistributed; users must obtain their own EUMETSAT licence.
+>**Research prototype, not for operational or commercial use.**
+>EUMETSAT data are not included and are not redistributed; users must obtain their own EUMETSAT licence.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24598531.svg)](https://doi.org/10.5281/zenodo.24598531)
 
@@ -183,3 +183,13 @@ ORCID: [0000-0001-7393-7249](https://orcid.org/0000-0001-7393-7249)
 
 This is a personal project, developed independently with publicly available data;
 it is not an official INAF product. Code released under the MIT License.
+
+## Data and licence
+
+The code is released under the MIT License.
+
+EUMETSAT FCI data (Level 1c Normal Resolution, EO:EUM:DAT:0662; Level 2 Cloud Mask, EO:EUM:DAT:0678) are not included and are not redistributed. Users must obtain their own EUMETSAT licence and download the data with `eumdac`.
+
+The trained model weights (`results/unet_best.pt`) are derived from EUMETSAT data and are released for non-commercial research use only.
+
+Contains modified EUMETSAT MTG FCI data (2026).
